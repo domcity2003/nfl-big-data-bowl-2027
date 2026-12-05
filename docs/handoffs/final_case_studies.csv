@@ -1,0 +1,4 @@
+nfl_id,display_name,combine_position,draft_class,draft_overall_pick,forty,n_plays,combine_top_mph,game_top_mph,z_track_vs_forty,z_game_vs_forty,score,pool_disagree_n,pool_games_sided_tracking
+59278,Isaiah Bond,WR,2025,,4.390,333,24.028,20.940,3.653,1.658,6.055,68,46
+55942,Byron Young,DL,2023,77,4.430,2535,23.254,18.574,2.712,1.620,4.393,68,46
+57181,Cole Bishop,DB,2024,60,4.450,1206,21.961,18.919,-2.097,-1.359,2.850,68,46

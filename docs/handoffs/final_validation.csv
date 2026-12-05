@@ -1,0 +1,214 @@
+stat,sample,group,n,est,lo,hi
+repeat fix,H1 seasons,MEAN4,114,0.4202,0.2327,0.5899
+repeat fix,H1 seasons,DL,29,0.5279,0.2157,0.7491
+repeat fix,H1 seasons,OL,26,0.3952,0.0238,0.7400
+repeat fix,H1 seasons,WR,27,0.2922,-0.1606,0.7101
+repeat fix,H1 seasons,DB,32,0.4654,0.0776,0.7169
+repeat p95,H1 seasons,MEAN4,114,0.6031,0.4441,0.7448
+repeat p95,H1 seasons,DL,29,0.7532,0.4885,0.9056
+repeat p95,H1 seasons,OL,26,0.3629,-0.1095,0.8132
+repeat p95,H1 seasons,WR,27,0.7091,0.5084,0.8641
+repeat p95,H1 seasons,DB,32,0.5873,0.2799,0.7878
+repeat raw,H1 seasons,MEAN4,114,0.1962,-0.0071,0.4303
+repeat raw,H1 seasons,DL,29,0.4495,0.0874,0.7619
+repeat raw,H1 seasons,OL,26,0.0855,-0.3998,0.5109
+repeat raw,H1 seasons,WR,27,0.1119,-0.2918,0.6230
+repeat raw,H1 seasons,DB,32,0.1381,-0.2701,0.5684
+repeat diff fix - p95,H1 seasons,MEAN4,114,-0.1829,-0.3791,0.0051
+repeat diff fix - p95,H1 seasons,DL,29,-0.2252,-0.4353,-0.0397
+repeat diff fix - p95,H1 seasons,OL,26,0.0323,-0.4627,0.5703
+repeat diff fix - p95,H1 seasons,WR,27,-0.4169,-0.7957,-0.0433
+repeat diff fix - p95,H1 seasons,DB,32,-0.1219,-0.5469,0.2225
+repeat diff fix - raw,H1 seasons,MEAN4,114,0.2239,0.0134,0.4052
+repeat diff fix - raw,H1 seasons,DL,29,0.0784,-0.2889,0.4560
+repeat diff fix - raw,H1 seasons,OL,26,0.3097,-0.1732,0.8326
+repeat diff fix - raw,H1 seasons,WR,27,0.1803,-0.2314,0.4425
+repeat diff fix - raw,H1 seasons,DB,32,0.3273,-0.1433,0.6979
+repeat fix + role both periods,H1 seasons,MEAN4,114,0.3999,0.1245,0.5875
+repeat fix + role both periods,H1 seasons,DL,29,0.5081,-0.0163,0.7755
+repeat fix + role both periods,H1 seasons,OL,26,0.4189,-0.3397,0.7743
+repeat fix + role both periods,H1 seasons,WR,27,0.2113,-0.2481,0.7391
+repeat fix + role both periods,H1 seasons,DB,32,0.4611,0.0159,0.7520
+repeat p95 + role both periods,H1 seasons,MEAN4,114,0.5615,0.3540,0.7249
+repeat p95 + role both periods,H1 seasons,DL,29,0.7045,0.4620,0.8680
+repeat p95 + role both periods,H1 seasons,OL,26,0.3826,-0.3000,0.8248
+repeat p95 + role both periods,H1 seasons,WR,27,0.5359,0.1205,0.8830
+repeat p95 + role both periods,H1 seasons,DB,32,0.6230,0.2841,0.8748
+repeat fix,H2 halves,MEAN4,151,0.5213,0.3956,0.6400
+repeat fix,H2 halves,DL,35,0.4834,0.1883,0.7379
+repeat fix,H2 halves,OL,40,0.5270,0.2846,0.7291
+repeat fix,H2 halves,WR,33,0.5315,0.2545,0.7684
+repeat fix,H2 halves,DB,43,0.5432,0.3404,0.7357
+repeat p95,H2 halves,MEAN4,151,0.5936,0.4675,0.6943
+repeat p95,H2 halves,DL,35,0.7065,0.5335,0.8394
+repeat p95,H2 halves,OL,40,0.5924,0.3002,0.7834
+repeat p95,H2 halves,WR,33,0.4911,0.1832,0.7525
+repeat p95,H2 halves,DB,43,0.5843,0.3130,0.7616
+repeat raw,H2 halves,MEAN4,151,0.3990,0.2685,0.5252
+repeat raw,H2 halves,DL,35,0.5025,0.1952,0.7082
+repeat raw,H2 halves,OL,40,0.3635,0.0685,0.6293
+repeat raw,H2 halves,WR,33,0.4117,0.1099,0.6832
+repeat raw,H2 halves,DB,43,0.3181,0.1176,0.5428
+repeat diff fix - p95,H2 halves,MEAN4,151,-0.0723,-0.2091,0.0850
+repeat diff fix - p95,H2 halves,DL,35,-0.2230,-0.4994,0.0237
+repeat diff fix - p95,H2 halves,OL,40,-0.0654,-0.3369,0.2532
+repeat diff fix - p95,H2 halves,WR,33,0.0404,-0.2924,0.4171
+repeat diff fix - p95,H2 halves,DB,43,-0.0411,-0.2457,0.2250
+repeat diff fix - raw,H2 halves,MEAN4,151,0.1223,0.0319,0.2079
+repeat diff fix - raw,H2 halves,DL,35,-0.0191,-0.2193,0.1946
+repeat diff fix - raw,H2 halves,OL,40,0.1635,-0.0505,0.3739
+repeat diff fix - raw,H2 halves,WR,33,0.1198,0.0017,0.2384
+repeat diff fix - raw,H2 halves,DB,43,0.2251,0.0472,0.3696
+repeat fix + role both periods,H2 halves,MEAN4,151,0.5220,0.3618,0.6671
+repeat fix + role both periods,H2 halves,DL,35,0.4064,0.0026,0.7485
+repeat fix + role both periods,H2 halves,OL,40,0.6327,0.3693,0.8048
+repeat fix + role both periods,H2 halves,WR,33,0.5174,0.1036,0.8072
+repeat fix + role both periods,H2 halves,DB,43,0.5313,0.2739,0.7489
+repeat p95 + role both periods,H2 halves,MEAN4,151,0.6005,0.4431,0.7176
+repeat p95 + role both periods,H2 halves,DL,35,0.6615,0.3932,0.8440
+repeat p95 + role both periods,H2 halves,OL,40,0.6937,0.4134,0.8986
+repeat p95 + role both periods,H2 halves,WR,33,0.4320,0.0369,0.7482
+repeat p95 + role both periods,H2 halves,DB,43,0.6148,0.3336,0.7855
+heldout MAE b0 -> p902,H1 seasons,POOLED,114,0.5386,NaN,NaN
+heldout spearman b0 -> p902,H1 seasons,MEAN4,114,0.4845,NaN,NaN
+heldout MAE fix -> p902,H1 seasons,POOLED,114,0.5262,NaN,NaN
+heldout spearman fix -> p902,H1 seasons,MEAN4,114,0.5489,NaN,NaN
+heldout MAE p95 -> p902,H1 seasons,POOLED,114,0.4650,NaN,NaN
+heldout spearman p95 -> p902,H1 seasons,MEAN4,114,0.6535,NaN,NaN
+heldout MAE raw -> p902,H1 seasons,POOLED,114,0.5617,NaN,NaN
+heldout spearman raw -> p902,H1 seasons,MEAN4,114,0.4556,NaN,NaN
+heldout MAE p95 - fix -> p902,H1 seasons,POOLED,114,-0.0613,-0.1204,-0.0056
+heldout MAE raw - fix -> p902,H1 seasons,POOLED,114,0.0355,-0.0176,0.0842
+heldout MAE b0 - fix -> p902,H1 seasons,POOLED,114,0.0124,-0.0460,0.0699
+heldout MAE b0 - p95 -> p902,H1 seasons,POOLED,114,0.0737,-0.0087,0.1566
+heldout MAE raw - p95 -> p902,H1 seasons,POOLED,114,0.0967,0.0101,0.1946
+heldout MAE b0 -> fix2,H1 seasons,POOLED,114,0.6172,NaN,NaN
+heldout spearman b0 -> fix2,H1 seasons,MEAN4,114,0.4435,NaN,NaN
+heldout MAE fix -> fix2,H1 seasons,POOLED,114,0.5871,NaN,NaN
+heldout spearman fix -> fix2,H1 seasons,MEAN4,114,0.5630,NaN,NaN
+heldout MAE p95 -> fix2,H1 seasons,POOLED,114,0.5711,NaN,NaN
+heldout spearman p95 -> fix2,H1 seasons,MEAN4,114,0.5449,NaN,NaN
+heldout MAE raw -> fix2,H1 seasons,POOLED,114,0.6125,NaN,NaN
+heldout spearman raw -> fix2,H1 seasons,MEAN4,114,0.4976,NaN,NaN
+heldout MAE p95 - fix -> fix2,H1 seasons,POOLED,114,-0.0159,-0.0661,0.0390
+heldout MAE raw - fix -> fix2,H1 seasons,POOLED,114,0.0255,-0.0189,0.0680
+heldout MAE b0 - fix -> fix2,H1 seasons,POOLED,114,0.0301,-0.0278,0.0840
+heldout MAE b0 - p95 -> fix2,H1 seasons,POOLED,114,0.0461,-0.0192,0.1105
+heldout MAE raw - p95 -> fix2,H1 seasons,POOLED,114,0.0414,-0.0228,0.1030
+heldout MAE b0 -> p952,H1 seasons,POOLED,114,0.5459,NaN,NaN
+heldout spearman b0 -> p952,H1 seasons,MEAN4,114,0.5058,NaN,NaN
+heldout MAE fix -> p952,H1 seasons,POOLED,114,0.5269,NaN,NaN
+heldout spearman fix -> p952,H1 seasons,MEAN4,114,0.5041,NaN,NaN
+heldout MAE p95 -> p952,H1 seasons,POOLED,114,0.4767,NaN,NaN
+heldout spearman p95 -> p952,H1 seasons,MEAN4,114,0.6188,NaN,NaN
+heldout MAE raw -> p952,H1 seasons,POOLED,114,0.5383,NaN,NaN
+heldout spearman raw -> p952,H1 seasons,MEAN4,114,0.5129,NaN,NaN
+heldout MAE p95 - fix -> p952,H1 seasons,POOLED,114,-0.0501,-0.1034,0.0064
+heldout MAE raw - fix -> p952,H1 seasons,POOLED,114,0.0114,-0.0546,0.0721
+heldout MAE b0 - fix -> p952,H1 seasons,POOLED,114,0.0191,-0.0494,0.0838
+heldout MAE b0 - p95 -> p952,H1 seasons,POOLED,114,0.0692,-0.0198,0.1626
+heldout MAE raw - p95 -> p952,H1 seasons,POOLED,114,0.0616,-0.0279,0.1573
+heldout MAE b0 -> p902,H2 halves,POOLED,151,0.5553,NaN,NaN
+heldout spearman b0 -> p902,H2 halves,MEAN4,151,0.2852,NaN,NaN
+heldout MAE fix -> p902,H2 halves,POOLED,151,0.4946,NaN,NaN
+heldout spearman fix -> p902,H2 halves,MEAN4,151,0.4922,NaN,NaN
+heldout MAE p95 -> p902,H2 halves,POOLED,151,0.4096,NaN,NaN
+heldout spearman p95 -> p902,H2 halves,MEAN4,151,0.6547,NaN,NaN
+heldout MAE raw -> p902,H2 halves,POOLED,151,0.5353,NaN,NaN
+heldout spearman raw -> p902,H2 halves,MEAN4,151,0.3787,NaN,NaN
+heldout MAE p95 - fix -> p902,H2 halves,POOLED,151,-0.0850,-0.1327,-0.0370
+heldout MAE raw - fix -> p902,H2 halves,POOLED,151,0.0408,0.0080,0.0721
+heldout MAE b0 - fix -> p902,H2 halves,POOLED,151,0.0607,0.0100,0.1069
+heldout MAE b0 - p95 -> p902,H2 halves,POOLED,151,0.1457,0.0839,0.2054
+heldout MAE raw - p95 -> p902,H2 halves,POOLED,151,0.1258,0.0641,0.1852
+heldout MAE b0 -> fix2,H2 halves,POOLED,151,0.6587,NaN,NaN
+heldout spearman b0 -> fix2,H2 halves,MEAN4,151,0.2594,NaN,NaN
+heldout MAE fix -> fix2,H2 halves,POOLED,151,0.5991,NaN,NaN
+heldout spearman fix -> fix2,H2 halves,MEAN4,151,0.5555,NaN,NaN
+heldout MAE p95 -> fix2,H2 halves,POOLED,151,0.5932,NaN,NaN
+heldout spearman p95 -> fix2,H2 halves,MEAN4,151,0.4323,NaN,NaN
+heldout MAE raw -> fix2,H2 halves,POOLED,151,0.6316,NaN,NaN
+heldout spearman raw -> fix2,H2 halves,MEAN4,151,0.4797,NaN,NaN
+heldout MAE p95 - fix -> fix2,H2 halves,POOLED,151,-0.0059,-0.0606,0.0472
+heldout MAE raw - fix -> fix2,H2 halves,POOLED,151,0.0325,-0.0036,0.0673
+heldout MAE b0 - fix -> fix2,H2 halves,POOLED,151,0.0596,-0.0015,0.1217
+heldout MAE b0 - p95 -> fix2,H2 halves,POOLED,151,0.0655,0.0125,0.1169
+heldout MAE raw - p95 -> fix2,H2 halves,POOLED,151,0.0384,-0.0189,0.1016
+heldout MAE b0 -> p952,H2 halves,POOLED,151,0.5639,NaN,NaN
+heldout spearman b0 -> p952,H2 halves,MEAN4,151,0.3338,NaN,NaN
+heldout MAE fix -> p952,H2 halves,POOLED,151,0.5123,NaN,NaN
+heldout spearman fix -> p952,H2 halves,MEAN4,151,0.5007,NaN,NaN
+heldout MAE p95 -> p952,H2 halves,POOLED,151,0.4630,NaN,NaN
+heldout spearman p95 -> p952,H2 halves,MEAN4,151,0.5934,NaN,NaN
+heldout MAE raw -> p952,H2 halves,POOLED,151,0.5512,NaN,NaN
+heldout spearman raw -> p952,H2 halves,MEAN4,151,0.4058,NaN,NaN
+heldout MAE p95 - fix -> p952,H2 halves,POOLED,151,-0.0492,-0.0970,0.0005
+heldout MAE raw - fix -> p952,H2 halves,POOLED,151,0.0390,0.0067,0.0717
+heldout MAE b0 - fix -> p952,H2 halves,POOLED,151,0.0516,-0.0035,0.1054
+heldout MAE b0 - p95 -> p952,H2 halves,POOLED,151,0.1009,0.0428,0.1595
+heldout MAE raw - p95 -> p952,H2 halves,POOLED,151,0.0882,0.0340,0.1449
+flag fix fast keeps sign,H1 seasons,ALL,26,0.7308,0.5392,0.8630
+flag fix fast mean period-2 gap (mph),H1 seasons,ALL,26,0.5604,NaN,NaN
+flag fix slow keeps sign,H1 seasons,ALL,27,0.8148,0.6330,0.9182
+flag fix slow mean period-2 gap (mph),H1 seasons,ALL,27,-0.5291,NaN,NaN
+flag fix either keeps sign,H1 seasons,ALL,53,0.7736,0.6447,0.8655
+flag fix base rate same sign,H1 seasons,ALL,114,0.6140,0.5223,0.6983
+flag fix share flagged,H1 seasons,ALL,114,0.4649,NaN,NaN
+flag p95 fast keeps sign,H1 seasons,ALL,24,0.8750,0.6900,0.9566
+flag p95 fast mean period-2 gap (mph),H1 seasons,ALL,24,0.7473,NaN,NaN
+flag p95 slow keeps sign,H1 seasons,ALL,24,0.8333,0.6415,0.9332
+flag p95 slow mean period-2 gap (mph),H1 seasons,ALL,24,-0.6271,NaN,NaN
+flag p95 either keeps sign,H1 seasons,ALL,48,0.8542,0.7283,0.9275
+flag p95 base rate same sign,H1 seasons,ALL,114,0.7018,0.6123,0.7780
+flag p95 share flagged,H1 seasons,ALL,114,0.4211,NaN,NaN
+flag raw fast keeps sign,H1 seasons,ALL,37,0.5135,0.3589,0.6655
+flag raw fast mean period-2 gap (mph),H1 seasons,ALL,37,0.2409,NaN,NaN
+flag raw slow keeps sign,H1 seasons,ALL,35,0.5714,0.4086,0.7202
+flag raw slow mean period-2 gap (mph),H1 seasons,ALL,35,-0.2171,NaN,NaN
+flag raw either keeps sign,H1 seasons,ALL,72,0.5417,0.4274,0.6517
+flag raw base rate same sign,H1 seasons,ALL,114,0.5965,0.5047,0.6820
+flag raw share flagged,H1 seasons,ALL,114,0.6316,NaN,NaN
+flag fix fast keeps sign,H2 halves,ALL,44,0.7727,0.6301,0.8716
+flag fix fast mean period-2 gap (mph),H2 halves,ALL,44,0.6081,NaN,NaN
+flag fix slow keeps sign,H2 halves,ALL,43,0.7674,0.6226,0.8685
+flag fix slow mean period-2 gap (mph),H2 halves,ALL,43,-0.6136,NaN,NaN
+flag fix either keeps sign,H2 halves,ALL,87,0.7701,0.6714,0.8460
+flag fix base rate same sign,H2 halves,ALL,151,0.6556,0.5768,0.7267
+flag fix share flagged,H2 halves,ALL,151,0.5762,NaN,NaN
+flag p95 fast keeps sign,H2 halves,ALL,33,0.7576,0.5898,0.8717
+flag p95 fast mean period-2 gap (mph),H2 halves,ALL,33,0.5558,NaN,NaN
+flag p95 slow keeps sign,H2 halves,ALL,31,0.8387,0.6737,0.9291
+flag p95 slow mean period-2 gap (mph),H2 halves,ALL,31,-0.6621,NaN,NaN
+flag p95 either keeps sign,H2 halves,ALL,64,0.7969,0.6829,0.8773
+flag p95 base rate same sign,H2 halves,ALL,151,0.6821,0.6041,0.7511
+flag p95 share flagged,H2 halves,ALL,151,0.4238,NaN,NaN
+flag raw fast keeps sign,H2 halves,ALL,47,0.7021,0.5602,0.8135
+flag raw fast mean period-2 gap (mph),H2 halves,ALL,47,0.6372,NaN,NaN
+flag raw slow keeps sign,H2 halves,ALL,55,0.6545,0.5225,0.7664
+flag raw slow mean period-2 gap (mph),H2 halves,ALL,55,-0.5242,NaN,NaN
+flag raw either keeps sign,H2 halves,ALL,102,0.6765,0.5807,0.7594
+flag raw base rate same sign,H2 halves,ALL,151,0.6026,0.5230,0.6772
+flag raw share flagged,H2 halves,ALL,151,0.6755,NaN,NaN
+H2 players,H2 halves,ALL,151,151.0000,NaN,NaN
+H2 players,H2 halves,DL,35,35.0000,NaN,NaN
+H2 players,H2 halves,OL,40,40.0000,NaN,NaN
+H2 players,H2 halves,WR,33,33.0000,NaN,NaN
+H2 players,H2 halves,DB,43,43.0000,NaN,NaN
+H2 share rookie seasons,H2 halves,ALL,151,0.7682,NaN,NaN
+H2 median week of 100th early play,H2 halves,ALL,151,4.0000,NaN,NaN
+H2 week of 100th early play p10,H2 halves,ALL,151,2.0000,NaN,NaN
+H2 week of 100th early play p90,H2 halves,ALL,151,8.0000,NaN,NaN
+H2 qualifiers with < 500 plays that season,H2 halves,ALL,151,69.0000,NaN,NaN
+H2 median plays that season,H2 halves,ALL,151,534.0000,NaN,NaN
+H2 class 2023,H2 halves,ALL,151,60.0000,NaN,NaN
+H2 class 2024,H2 halves,ALL,151,61.0000,NaN,NaN
+H2 class 2025,H2 halves,ALL,151,30.0000,NaN,NaN
+H3 missing roleA1,H1 seasons,ALL,114,0.0000,NaN,NaN
+H3 missing roleA1,H2 halves,ALL,151,0.0000,NaN,NaN
+H3 missing roleB1,H1 seasons,ALL,114,0.0000,NaN,NaN
+H3 missing roleB1,H2 halves,ALL,151,0.0000,NaN,NaN
+H3 missing roleA2,H1 seasons,ALL,114,0.0000,NaN,NaN
+H3 missing roleA2,H2 halves,ALL,151,0.0000,NaN,NaN
+H3 missing roleB2,H1 seasons,ALL,114,0.0000,NaN,NaN
+H3 missing roleB2,H2 halves,ALL,151,0.0000,NaN,NaN
+H2 players also in H1,H2 halves,ALL,151,100.0000,NaN,NaN

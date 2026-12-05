@@ -1,0 +1,659 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="936pt" height="489.6pt" viewBox="0 0 936 489.6" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-10-12T23:04:46.546183</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 489.6 
+L 936 489.6 
+L 936 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 186.158323 147.0744 
+L 246.817161 147.0744 
+Q 250.515871 147.0744 250.515871 149.6304 
+L 250.515871 188.4816 
+Q 250.515871 191.0376 246.817161 191.0376 
+L 186.158323 191.0376 
+Q 182.459613 191.0376 182.459613 188.4816 
+L 182.459613 149.6304 
+Q 182.459613 147.0744 186.158323 147.0744 
+z
+" clip-path="url(#pc87a7fc895)" style="fill: #1c5cab"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 260.132516 147.0744 
+L 320.791355 147.0744 
+Q 324.490065 147.0744 324.490065 149.6304 
+L 324.490065 188.4816 
+Q 324.490065 191.0376 320.791355 191.0376 
+L 260.132516 191.0376 
+Q 256.433806 191.0376 256.433806 188.4816 
+L 256.433806 149.6304 
+Q 256.433806 147.0744 260.132516 147.0744 
+z
+" clip-path="url(#pc87a7fc895)" style="fill: #1c5cab"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 334.10671 147.0744 
+L 394.765548 147.0744 
+Q 398.464258 147.0744 398.464258 149.6304 
+L 398.464258 188.4816 
+Q 398.464258 191.0376 394.765548 191.0376 
+L 334.10671 191.0376 
+Q 330.408 191.0376 330.408 188.4816 
+L 330.408 149.6304 
+Q 330.408 147.0744 334.10671 147.0744 
+z
+" clip-path="url(#pc87a7fc895)" style="fill: #1c5cab"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 408.080903 147.0744 
+L 468.739742 147.0744 
+Q 472.438452 147.0744 472.438452 149.6304 
+L 472.438452 188.4816 
+Q 472.438452 191.0376 468.739742 191.0376 
+L 408.080903 191.0376 
+Q 404.382194 191.0376 404.382194 188.4816 
+L 404.382194 149.6304 
+Q 404.382194 147.0744 408.080903 147.0744 
+z
+" clip-path="url(#pc87a7fc895)" style="fill: #1c5cab"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 186.158323 198.1944 
+L 246.817161 198.1944 
+Q 250.515871 198.1944 250.515871 200.7504 
+L 250.515871 239.6016 
+Q 250.515871 242.1576 246.817161 242.1576 
+L 186.158323 242.1576 
+Q 182.459613 242.1576 182.459613 239.6016 
+L 182.459613 200.7504 
+Q 182.459613 198.1944 186.158323 198.1944 
+z
+" clip-path="url(#pc87a7fc895)" style="fill: #f0efec"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 260.132516 198.1944 
+L 320.791355 198.1944 
+Q 324.490065 198.1944 324.490065 200.7504 
+L 324.490065 239.6016 
+Q 324.490065 242.1576 320.791355 242.1576 
+L 260.132516 242.1576 
+Q 256.433806 242.1576 256.433806 239.6016 
+L 256.433806 200.7504 
+Q 256.433806 198.1944 260.132516 198.1944 
+z
+" clip-path="url(#pc87a7fc895)" style="fill: #f0efec"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 334.10671 198.1944 
+L 394.765548 198.1944 
+Q 398.464258 198.1944 398.464258 200.7504 
+L 398.464258 239.6016 
+Q 398.464258 242.1576 394.765548 242.1576 
+L 334.10671 242.1576 
+Q 330.408 242.1576 330.408 239.6016 
+L 330.408 200.7504 
+Q 330.408 198.1944 334.10671 198.1944 
+z
+" clip-path="url(#pc87a7fc895)" style="fill: #f0efec"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 408.080903 198.1944 
+L 468.739742 198.1944 
+Q 472.438452 198.1944 472.438452 200.7504 
+L 472.438452 239.6016 
+Q 472.438452 242.1576 468.739742 242.1576 
+L 408.080903 242.1576 
+Q 404.382194 242.1576 404.382194 239.6016 
+L 404.382194 200.7504 
+Q 404.382194 198.1944 408.080903 198.1944 
+z
+" clip-path="url(#pc87a7fc895)" style="fill: #f0efec"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 186.158323 249.3144 
+L 246.817161 249.3144 
+Q 250.515871 249.3144 250.515871 251.8704 
+L 250.515871 290.7216 
+Q 250.515871 293.2776 246.817161 293.2776 
+L 186.158323 293.2776 
+Q 182.459613 293.2776 182.459613 290.7216 
+L 182.459613 251.8704 
+Q 182.459613 249.3144 186.158323 249.3144 
+z
+" clip-path="url(#pc87a7fc895)" style="fill: #f0efec"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 260.132516 249.3144 
+L 320.791355 249.3144 
+Q 324.490065 249.3144 324.490065 251.8704 
+L 324.490065 290.7216 
+Q 324.490065 293.2776 320.791355 293.2776 
+L 260.132516 293.2776 
+Q 256.433806 293.2776 256.433806 290.7216 
+L 256.433806 251.8704 
+Q 256.433806 249.3144 260.132516 249.3144 
+z
+" clip-path="url(#pc87a7fc895)" style="fill: #f0efec"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 334.10671 249.3144 
+L 394.765548 249.3144 
+Q 398.464258 249.3144 398.464258 251.8704 
+L 398.464258 290.7216 
+Q 398.464258 293.2776 394.765548 293.2776 
+L 334.10671 293.2776 
+Q 330.408 293.2776 330.408 290.7216 
+L 330.408 251.8704 
+Q 330.408 249.3144 334.10671 249.3144 
+z
+" clip-path="url(#pc87a7fc895)" style="fill: #f0efec"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 408.080903 249.3144 
+L 468.739742 249.3144 
+Q 472.438452 249.3144 472.438452 251.8704 
+L 472.438452 290.7216 
+Q 472.438452 293.2776 468.739742 293.2776 
+L 408.080903 293.2776 
+Q 404.382194 293.2776 404.382194 290.7216 
+L 404.382194 251.8704 
+Q 404.382194 249.3144 408.080903 249.3144 
+z
+" clip-path="url(#pc87a7fc895)" style="fill: #f0efec"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 186.158323 300.4344 
+L 246.817161 300.4344 
+Q 250.515871 300.4344 250.515871 302.9904 
+L 250.515871 341.8416 
+Q 250.515871 344.3976 246.817161 344.3976 
+L 186.158323 344.3976 
+Q 182.459613 344.3976 182.459613 341.8416 
+L 182.459613 302.9904 
+Q 182.459613 300.4344 186.158323 300.4344 
+z
+" clip-path="url(#pc87a7fc895)" style="fill: #f0efec"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 260.132516 300.4344 
+L 320.791355 300.4344 
+Q 324.490065 300.4344 324.490065 302.9904 
+L 324.490065 341.8416 
+Q 324.490065 344.3976 320.791355 344.3976 
+L 260.132516 344.3976 
+Q 256.433806 344.3976 256.433806 341.8416 
+L 256.433806 302.9904 
+Q 256.433806 300.4344 260.132516 300.4344 
+z
+" clip-path="url(#pc87a7fc895)" style="fill: #f0efec"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 334.10671 300.4344 
+L 394.765548 300.4344 
+Q 398.464258 300.4344 398.464258 302.9904 
+L 398.464258 341.8416 
+Q 398.464258 344.3976 394.765548 344.3976 
+L 334.10671 344.3976 
+Q 330.408 344.3976 330.408 341.8416 
+L 330.408 302.9904 
+Q 330.408 300.4344 334.10671 300.4344 
+z
+" clip-path="url(#pc87a7fc895)" style="fill: #f0efec"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 408.080903 300.4344 
+L 468.739742 300.4344 
+Q 472.438452 300.4344 472.438452 302.9904 
+L 472.438452 341.8416 
+Q 472.438452 344.3976 468.739742 344.3976 
+L 408.080903 344.3976 
+Q 404.382194 344.3976 404.382194 341.8416 
+L 404.382194 302.9904 
+Q 404.382194 300.4344 408.080903 300.4344 
+z
+" clip-path="url(#pc87a7fc895)" style="fill: #f0efec"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 186.158323 351.5544 
+L 246.817161 351.5544 
+Q 250.515871 351.5544 250.515871 354.1104 
+L 250.515871 392.9616 
+Q 250.515871 395.5176 246.817161 395.5176 
+L 186.158323 395.5176 
+Q 182.459613 395.5176 182.459613 392.9616 
+L 182.459613 354.1104 
+Q 182.459613 351.5544 186.158323 351.5544 
+z
+" clip-path="url(#pc87a7fc895)" style="fill: #f0efec"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 260.132516 351.5544 
+L 320.791355 351.5544 
+Q 324.490065 351.5544 324.490065 354.1104 
+L 324.490065 392.9616 
+Q 324.490065 395.5176 320.791355 395.5176 
+L 260.132516 395.5176 
+Q 256.433806 395.5176 256.433806 392.9616 
+L 256.433806 354.1104 
+Q 256.433806 351.5544 260.132516 351.5544 
+z
+" clip-path="url(#pc87a7fc895)" style="fill: #f0efec"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 334.10671 351.5544 
+L 394.765548 351.5544 
+Q 398.464258 351.5544 398.464258 354.1104 
+L 398.464258 392.9616 
+Q 398.464258 395.5176 394.765548 395.5176 
+L 334.10671 395.5176 
+Q 330.408 395.5176 330.408 392.9616 
+L 330.408 354.1104 
+Q 330.408 351.5544 334.10671 351.5544 
+z
+" clip-path="url(#pc87a7fc895)" style="fill: #f0efec"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 408.080903 351.5544 
+L 468.739742 351.5544 
+Q 472.438452 351.5544 472.438452 354.1104 
+L 472.438452 392.9616 
+Q 472.438452 395.5176 468.739742 395.5176 
+L 408.080903 395.5176 
+Q 404.382194 395.5176 404.382194 392.9616 
+L 404.382194 354.1104 
+Q 404.382194 351.5544 408.080903 351.5544 
+z
+" clip-path="url(#pc87a7fc895)" style="fill: #f0efec"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 186.158323 402.6744 
+L 246.817161 402.6744 
+Q 250.515871 402.6744 250.515871 405.2304 
+L 250.515871 444.0816 
+Q 250.515871 446.6376 246.817161 446.6376 
+L 186.158323 446.6376 
+Q 182.459613 446.6376 182.459613 444.0816 
+L 182.459613 405.2304 
+Q 182.459613 402.6744 186.158323 402.6744 
+z
+" clip-path="url(#pc87a7fc895)" style="fill: #f0efec"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 260.132516 402.6744 
+L 320.791355 402.6744 
+Q 324.490065 402.6744 324.490065 405.2304 
+L 324.490065 444.0816 
+Q 324.490065 446.6376 320.791355 446.6376 
+L 260.132516 446.6376 
+Q 256.433806 446.6376 256.433806 444.0816 
+L 256.433806 405.2304 
+Q 256.433806 402.6744 260.132516 402.6744 
+z
+" clip-path="url(#pc87a7fc895)" style="fill: #f0efec"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 334.10671 402.6744 
+L 394.765548 402.6744 
+Q 398.464258 402.6744 398.464258 405.2304 
+L 398.464258 444.0816 
+Q 398.464258 446.6376 394.765548 446.6376 
+L 334.10671 446.6376 
+Q 330.408 446.6376 330.408 444.0816 
+L 330.408 405.2304 
+Q 330.408 402.6744 334.10671 402.6744 
+z
+" clip-path="url(#pc87a7fc895)" style="fill: #b7d3f6"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 408.080903 402.6744 
+L 468.739742 402.6744 
+Q 472.438452 402.6744 472.438452 405.2304 
+L 472.438452 444.0816 
+Q 472.438452 446.6376 468.739742 446.6376 
+L 408.080903 446.6376 
+Q 404.382194 446.6376 404.382194 444.0816 
+L 404.382194 405.2304 
+Q 404.382194 402.6744 408.080903 402.6744 
+z
+" clip-path="url(#pc87a7fc895)" style="fill: #f0efec"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 13.05871 194.616 
+L 922.94129 194.616 
+" clip-path="url(#pc87a7fc895)" style="fill: none; stroke: #e6e5e1; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 13.05871 245.736 
+L 922.94129 245.736 
+" clip-path="url(#pc87a7fc895)" style="fill: none; stroke: #e6e5e1; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 13.05871 296.856 
+L 922.94129 296.856 
+" clip-path="url(#pc87a7fc895)" style="fill: none; stroke: #e6e5e1; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 13.05871 347.976 
+L 922.94129 347.976 
+" clip-path="url(#pc87a7fc895)" style="fill: none; stroke: #e6e5e1; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 13.05871 399.096 
+L 922.94129 399.096 
+" clip-path="url(#pc87a7fc895)" style="fill: none; stroke: #e6e5e1; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Times New Roman'; text-anchor: middle; fill: #0b0b0b" x="216.487742" y="128.372555" transform="rotate(-0 216.487742 128.372555)">DL</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Times New Roman'; text-anchor: middle; fill: #0b0b0b" x="290.461935" y="128.372555" transform="rotate(-0 290.461935 128.372555)">OL</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Times New Roman'; text-anchor: middle; fill: #0b0b0b" x="364.436129" y="128.372555" transform="rotate(-0 364.436129 128.372555)">WR</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Times New Roman'; text-anchor: middle; fill: #0b0b0b" x="438.410323" y="128.372555" transform="rotate(-0 438.410323 128.372555)">DB</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Times New Roman'; text-anchor: start; fill: #0b0b0b" x="16.757419" y="128.375953" transform="rotate(-0 16.757419 128.375953)">Drill quality</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Times New Roman'; text-anchor: start; fill: #0b0b0b" x="486.493548" y="128.375953" transform="rotate(-0 486.493548 128.375953)">Verdict</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'Times New Roman'; text-anchor: start; fill: #0b0b0b" x="16.757419" y="171.709198" transform="rotate(-0 16.757419 171.709198)">Top speed</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'Times New Roman'; text-anchor: middle; fill: #ffffff" x="216.487742" y="161.254485" transform="rotate(-0 216.487742 161.254485)">Trust</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 9.5px; font-family: 'Times New Roman'; text-anchor: middle; fill: #ffffff" x="216.487742" y="174.391511" transform="rotate(-0 216.487742 174.391511)">+0.47</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8px; font-family: 'Times New Roman'; text-anchor: middle; fill: #ffffff; opacity: 0.9" x="216.487742" y="185.795019" transform="rotate(-0 216.487742 185.795019)">drill rel 0.99</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'Times New Roman'; text-anchor: middle; fill: #ffffff" x="290.461935" y="161.254485" transform="rotate(-0 290.461935 161.254485)">Trust</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 9.5px; font-family: 'Times New Roman'; text-anchor: middle; fill: #ffffff" x="290.461935" y="174.391511" transform="rotate(-0 290.461935 174.391511)">+0.37</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 8px; font-family: 'Times New Roman'; text-anchor: middle; fill: #ffffff; opacity: 0.9" x="290.461935" y="185.795019" transform="rotate(-0 290.461935 185.795019)">drill rel 0.96</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'Times New Roman'; text-anchor: middle; fill: #ffffff" x="364.436129" y="161.254485" transform="rotate(-0 364.436129 161.254485)">Trust</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 9.5px; font-family: 'Times New Roman'; text-anchor: middle; fill: #ffffff" x="364.436129" y="174.391511" transform="rotate(-0 364.436129 174.391511)">+0.52</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 8px; font-family: 'Times New Roman'; text-anchor: middle; fill: #ffffff; opacity: 0.9" x="364.436129" y="185.795019" transform="rotate(-0 364.436129 185.795019)">drill rel 0.95</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'Times New Roman'; text-anchor: middle; fill: #ffffff" x="438.410323" y="161.254485" transform="rotate(-0 438.410323 161.254485)">Trust</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 9.5px; font-family: 'Times New Roman'; text-anchor: middle; fill: #ffffff" x="438.410323" y="174.391511" transform="rotate(-0 438.410323 174.391511)">+0.47</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 8px; font-family: 'Times New Roman'; text-anchor: middle; fill: #ffffff; opacity: 0.9" x="438.410323" y="185.795019" transform="rotate(-0 438.410323 185.795019)">drill rel 0.96</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 10.5px; font-family: 'Times New Roman'; fill: #0b0b0b" transform="translate(486.493548 166.002899)">Trust in every group. The forty gives the same answer for DL, WR</text>
+    <text style="font-size: 10.5px; font-family: 'Times New Roman'; fill: #0b0b0b" transform="translate(486.493548 177.133925)">and DB; for OL the tracked number adds (nominal).</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 11.5px; font-family: 'Times New Roman'; text-anchor: start; fill: #0b0b0b" x="16.757419" y="222.927689" transform="rotate(-0 16.757419 222.927689)">40 start acceleration</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 10.5px; font-family: 'Times New Roman'; text-anchor: middle; fill: #52514e" x="216.487742" y="212.45908" transform="rotate(-0 216.487742 212.45908)">Don't</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 9.5px; font-family: 'Times New Roman'; text-anchor: middle; fill: #52514e" x="216.487742" y="225.511511" transform="rotate(-0 216.487742 225.511511)">-0.05</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 8px; font-family: 'Times New Roman'; text-anchor: middle; fill: #52514e; opacity: 0.9" x="216.487742" y="236.915019" transform="rotate(-0 216.487742 236.915019)">drill rel 0.71</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 10.5px; font-family: 'Times New Roman'; text-anchor: middle; fill: #52514e" x="290.461935" y="212.45908" transform="rotate(-0 290.461935 212.45908)">Don't</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 9.5px; font-family: 'Times New Roman'; text-anchor: middle; fill: #52514e" x="290.461935" y="225.511511" transform="rotate(-0 290.461935 225.511511)">+0.15</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 8px; font-family: 'Times New Roman'; text-anchor: middle; fill: #52514e; opacity: 0.9" x="290.461935" y="236.915019" transform="rotate(-0 290.461935 236.915019)">drill rel 0.81</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 10.5px; font-family: 'Times New Roman'; text-anchor: middle; fill: #52514e" x="364.436129" y="212.45908" transform="rotate(-0 364.436129 212.45908)">Don't</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 9.5px; font-family: 'Times New Roman'; text-anchor: middle; fill: #52514e" x="364.436129" y="225.511511" transform="rotate(-0 364.436129 225.511511)">+0.01</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 8px; font-family: 'Times New Roman'; text-anchor: middle; fill: #52514e; opacity: 0.9" x="364.436129" y="236.915019" transform="rotate(-0 364.436129 236.915019)">drill rel 0.20</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 10.5px; font-family: 'Times New Roman'; text-anchor: middle; fill: #52514e" x="438.410323" y="212.45908" transform="rotate(-0 438.410323 212.45908)">Don't</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 9.5px; font-family: 'Times New Roman'; text-anchor: middle; fill: #52514e" x="438.410323" y="225.511511" transform="rotate(-0 438.410323 225.511511)">+0.01</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 8px; font-family: 'Times New Roman'; text-anchor: middle; fill: #52514e; opacity: 0.9" x="438.410323" y="236.915019" transform="rotate(-0 438.410323 236.915019)">drill rel 0.51</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 10.5px; font-family: 'Times New Roman'; text-anchor: start; fill: #52514e" x="486.493548" y="222.688412" transform="rotate(-0 486.493548 222.688412)">Do not use. The start of the 40 clip is poorly measured.</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 11.5px; font-family: 'Times New Roman'; text-anchor: start; fill: #0b0b0b" x="16.757419" y="274.047689" transform="rotate(-0 16.757419 274.047689)">Multi-drill acceleration</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 10.5px; font-family: 'Times New Roman'; text-anchor: middle; fill: #52514e" x="216.487742" y="263.57908" transform="rotate(-0 216.487742 263.57908)">Don't</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 9.5px; font-family: 'Times New Roman'; text-anchor: middle; fill: #52514e" x="216.487742" y="276.631511" transform="rotate(-0 216.487742 276.631511)">+0.17</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 8px; font-family: 'Times New Roman'; text-anchor: middle; fill: #52514e; opacity: 0.9" x="216.487742" y="288.035019" transform="rotate(-0 216.487742 288.035019)">drill rel 0.70</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 10.5px; font-family: 'Times New Roman'; text-anchor: middle; fill: #52514e" x="290.461935" y="263.57908" transform="rotate(-0 290.461935 263.57908)">Don't</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 9.5px; font-family: 'Times New Roman'; text-anchor: middle; fill: #52514e" x="290.461935" y="276.631511" transform="rotate(-0 290.461935 276.631511)">+0.16</text>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 8px; font-family: 'Times New Roman'; text-anchor: middle; fill: #52514e; opacity: 0.9" x="290.461935" y="288.035019" transform="rotate(-0 290.461935 288.035019)">drill rel 0.31</text>
+   </g>
+   <g id="text_42">
+    <text style="font-size: 10.5px; font-family: 'Times New Roman'; text-anchor: middle; fill: #52514e" x="364.436129" y="263.57908" transform="rotate(-0 364.436129 263.57908)">Don't</text>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 9.5px; font-family: 'Times New Roman'; text-anchor: middle; fill: #52514e" x="364.436129" y="276.631511" transform="rotate(-0 364.436129 276.631511)">0.00</text>
+   </g>
+   <g id="text_44">
+    <text style="font-size: 8px; font-family: 'Times New Roman'; text-anchor: middle; fill: #52514e; opacity: 0.9" x="364.436129" y="288.035019" transform="rotate(-0 364.436129 288.035019)">drill rel 0.68</text>
+   </g>
+   <g id="text_45">
+    <text style="font-size: 10.5px; font-family: 'Times New Roman'; text-anchor: middle; fill: #52514e" x="438.410323" y="263.57908" transform="rotate(-0 438.410323 263.57908)">Don't</text>
+   </g>
+   <g id="text_46">
+    <text style="font-size: 9.5px; font-family: 'Times New Roman'; text-anchor: middle; fill: #52514e" x="438.410323" y="276.631511" transform="rotate(-0 438.410323 276.631511)">-0.06</text>
+   </g>
+   <g id="text_47">
+    <text style="font-size: 8px; font-family: 'Times New Roman'; text-anchor: middle; fill: #52514e; opacity: 0.9" x="438.410323" y="288.035019" transform="rotate(-0 438.410323 288.035019)">drill rel 0.17</text>
+   </g>
+   <g id="text_48">
+    <text style="font-size: 10.5px; font-family: 'Times New Roman'; text-anchor: start; fill: #52514e" x="486.493548" y="273.808412" transform="rotate(-0 486.493548 273.808412)">Do not trust. A DL hint under the p90 statistic only (exploratory).</text>
+   </g>
+   <g id="text_49">
+    <text style="font-size: 11.5px; font-family: 'Times New Roman'; text-anchor: start; fill: #0b0b0b" x="16.757419" y="325.167689" transform="rotate(-0 16.757419 325.167689)">Re-acceleration at speed</text>
+   </g>
+   <g id="text_50">
+    <text style="font-size: 10.5px; font-family: 'Times New Roman'; text-anchor: middle; fill: #52514e" x="216.487742" y="314.69908" transform="rotate(-0 216.487742 314.69908)">Don't</text>
+   </g>
+   <g id="text_51">
+    <text style="font-size: 9.5px; font-family: 'Times New Roman'; text-anchor: middle; fill: #52514e" x="216.487742" y="327.751511" transform="rotate(-0 216.487742 327.751511)">+0.15</text>
+   </g>
+   <g id="text_52">
+    <text style="font-size: 8px; font-family: 'Times New Roman'; text-anchor: middle; fill: #52514e; opacity: 0.9" x="216.487742" y="339.155019" transform="rotate(-0 216.487742 339.155019)">drill rel 0.85</text>
+   </g>
+   <g id="text_53">
+    <text style="font-size: 10.5px; font-family: 'Times New Roman'; text-anchor: middle; fill: #52514e" x="290.461935" y="314.69908" transform="rotate(-0 290.461935 314.69908)">Don't</text>
+   </g>
+   <g id="text_54">
+    <text style="font-size: 9.5px; font-family: 'Times New Roman'; text-anchor: middle; fill: #52514e" x="290.461935" y="327.751511" transform="rotate(-0 290.461935 327.751511)">+0.05</text>
+   </g>
+   <g id="text_55">
+    <text style="font-size: 8px; font-family: 'Times New Roman'; text-anchor: middle; fill: #52514e; opacity: 0.9" x="290.461935" y="339.155019" transform="rotate(-0 290.461935 339.155019)">drill rel 0.45</text>
+   </g>
+   <g id="text_56">
+    <text style="font-size: 10.5px; font-family: 'Times New Roman'; text-anchor: middle; fill: #52514e" x="364.436129" y="314.69908" transform="rotate(-0 364.436129 314.69908)">Don't</text>
+   </g>
+   <g id="text_57">
+    <text style="font-size: 9.5px; font-family: 'Times New Roman'; text-anchor: middle; fill: #52514e" x="364.436129" y="327.751511" transform="rotate(-0 364.436129 327.751511)">+0.06</text>
+   </g>
+   <g id="text_58">
+    <text style="font-size: 8px; font-family: 'Times New Roman'; text-anchor: middle; fill: #52514e; opacity: 0.9" x="364.436129" y="339.155019" transform="rotate(-0 364.436129 339.155019)">drill rel 0.66</text>
+   </g>
+   <g id="text_59">
+    <text style="font-size: 10.5px; font-family: 'Times New Roman'; text-anchor: middle; fill: #52514e" x="438.410323" y="314.69908" transform="rotate(-0 438.410323 314.69908)">Don't</text>
+   </g>
+   <g id="text_60">
+    <text style="font-size: 9.5px; font-family: 'Times New Roman'; text-anchor: middle; fill: #52514e" x="438.410323" y="327.751511" transform="rotate(-0 438.410323 327.751511)">-0.14</text>
+   </g>
+   <g id="text_61">
+    <text style="font-size: 8px; font-family: 'Times New Roman'; text-anchor: middle; fill: #52514e; opacity: 0.9" x="438.410323" y="339.155019" transform="rotate(-0 438.410323 339.155019)">drill rel 0.25</text>
+   </g>
+   <g id="text_62">
+    <text style="font-size: 10.5px; font-family: 'Times New Roman'; text-anchor: start; fill: #52514e" x="486.493548" y="324.92308" transform="rotate(-0 486.493548 324.92308)">Do not trust.</text>
+   </g>
+   <g id="text_63">
+    <text style="font-size: 11.5px; font-family: 'Times New Roman'; text-anchor: start; fill: #0b0b0b" x="16.757419" y="376.287689" transform="rotate(-0 16.757419 376.287689)">Braking</text>
+   </g>
+   <g id="text_64">
+    <text style="font-size: 10.5px; font-family: 'Times New Roman'; text-anchor: middle; fill: #52514e" x="216.487742" y="365.81908" transform="rotate(-0 216.487742 365.81908)">Don't</text>
+   </g>
+   <g id="text_65">
+    <text style="font-size: 9.5px; font-family: 'Times New Roman'; text-anchor: middle; fill: #52514e" x="216.487742" y="378.871511" transform="rotate(-0 216.487742 378.871511)">-0.07</text>
+   </g>
+   <g id="text_66">
+    <text style="font-size: 8px; font-family: 'Times New Roman'; text-anchor: middle; fill: #52514e; opacity: 0.9" x="216.487742" y="390.275019" transform="rotate(-0 216.487742 390.275019)">drill rel 0.49</text>
+   </g>
+   <g id="text_67">
+    <text style="font-size: 10.5px; font-family: 'Times New Roman'; text-anchor: middle; fill: #52514e" x="290.461935" y="365.81908" transform="rotate(-0 290.461935 365.81908)">Don't</text>
+   </g>
+   <g id="text_68">
+    <text style="font-size: 9.5px; font-family: 'Times New Roman'; text-anchor: middle; fill: #52514e" x="290.461935" y="378.871511" transform="rotate(-0 290.461935 378.871511)">+0.04</text>
+   </g>
+   <g id="text_69">
+    <text style="font-size: 8px; font-family: 'Times New Roman'; text-anchor: middle; fill: #52514e; opacity: 0.9" x="290.461935" y="390.275019" transform="rotate(-0 290.461935 390.275019)">drill rel 0.29</text>
+   </g>
+   <g id="text_70">
+    <text style="font-size: 10.5px; font-family: 'Times New Roman'; text-anchor: middle; fill: #52514e" x="364.436129" y="365.81908" transform="rotate(-0 364.436129 365.81908)">Don't</text>
+   </g>
+   <g id="text_71">
+    <text style="font-size: 9.5px; font-family: 'Times New Roman'; text-anchor: middle; fill: #52514e" x="364.436129" y="378.871511" transform="rotate(-0 364.436129 378.871511)">-0.01</text>
+   </g>
+   <g id="text_72">
+    <text style="font-size: 8px; font-family: 'Times New Roman'; text-anchor: middle; fill: #52514e; opacity: 0.9" x="364.436129" y="390.275019" transform="rotate(-0 364.436129 390.275019)">drill rel 0.29</text>
+   </g>
+   <g id="text_73">
+    <text style="font-size: 10.5px; font-family: 'Times New Roman'; text-anchor: middle; fill: #52514e" x="438.410323" y="365.81908" transform="rotate(-0 438.410323 365.81908)">Don't</text>
+   </g>
+   <g id="text_74">
+    <text style="font-size: 9.5px; font-family: 'Times New Roman'; text-anchor: middle; fill: #52514e" x="438.410323" y="378.871511" transform="rotate(-0 438.410323 378.871511)">-0.12</text>
+   </g>
+   <g id="text_75">
+    <text style="font-size: 8px; font-family: 'Times New Roman'; text-anchor: middle; fill: #52514e; opacity: 0.9" x="438.410323" y="390.275019" transform="rotate(-0 438.410323 390.275019)">drill rel 0.23</text>
+   </g>
+   <g id="text_76">
+    <text style="font-size: 10.5px; font-family: 'Times New Roman'; text-anchor: start; fill: #52514e" x="486.493548" y="376.048412" transform="rotate(-0 486.493548 376.048412)">Do not trust. The drill itself barely repeats (r 0.23-0.49).</text>
+   </g>
+   <g id="text_77">
+    <text style="font-size: 11.5px; font-family: 'Times New Roman'; text-anchor: start; fill: #0b0b0b" x="16.757419" y="427.407689" transform="rotate(-0 16.757419 427.407689)">Turning (sideways accel.)</text>
+   </g>
+   <g id="text_78">
+    <text style="font-size: 10.5px; font-family: 'Times New Roman'; text-anchor: middle; fill: #52514e" x="216.487742" y="416.93908" transform="rotate(-0 216.487742 416.93908)">Don't</text>
+   </g>
+   <g id="text_79">
+    <text style="font-size: 9.5px; font-family: 'Times New Roman'; text-anchor: middle; fill: #52514e" x="216.487742" y="429.991511" transform="rotate(-0 216.487742 429.991511)">+0.18</text>
+   </g>
+   <g id="text_80">
+    <text style="font-size: 8px; font-family: 'Times New Roman'; text-anchor: middle; fill: #52514e; opacity: 0.9" x="216.487742" y="441.395019" transform="rotate(-0 216.487742 441.395019)">drill rel 0.63</text>
+   </g>
+   <g id="text_81">
+    <text style="font-size: 10.5px; font-family: 'Times New Roman'; text-anchor: middle; fill: #52514e" x="290.461935" y="416.93908" transform="rotate(-0 290.461935 416.93908)">Don't</text>
+   </g>
+   <g id="text_82">
+    <text style="font-size: 9.5px; font-family: 'Times New Roman'; text-anchor: middle; fill: #52514e" x="290.461935" y="429.991511" transform="rotate(-0 290.461935 429.991511)">-0.08</text>
+   </g>
+   <g id="text_83">
+    <text style="font-size: 8px; font-family: 'Times New Roman'; text-anchor: middle; fill: #52514e; opacity: 0.9" x="290.461935" y="441.395019" transform="rotate(-0 290.461935 441.395019)">drill rel 0.34</text>
+   </g>
+   <g id="text_84">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'Times New Roman'; text-anchor: middle; fill: #0b0b0b" x="364.436129" y="416.854485" transform="rotate(-0 364.436129 416.854485)">~ Care</text>
+   </g>
+   <g id="text_85">
+    <text style="font-size: 9.5px; font-family: 'Times New Roman'; text-anchor: middle; fill: #0b0b0b" x="364.436129" y="429.991511" transform="rotate(-0 364.436129 429.991511)">+0.43</text>
+   </g>
+   <g id="text_86">
+    <text style="font-size: 8px; font-family: 'Times New Roman'; text-anchor: middle; fill: #0b0b0b; opacity: 0.9" x="364.436129" y="441.395019" transform="rotate(-0 364.436129 441.395019)">drill rel 0.58</text>
+   </g>
+   <g id="text_87">
+    <text style="font-size: 10.5px; font-family: 'Times New Roman'; text-anchor: middle; fill: #52514e" x="438.410323" y="416.93908" transform="rotate(-0 438.410323 416.93908)">Don't</text>
+   </g>
+   <g id="text_88">
+    <text style="font-size: 9.5px; font-family: 'Times New Roman'; text-anchor: middle; fill: #52514e" x="438.410323" y="429.991511" transform="rotate(-0 438.410323 429.991511)">+0.08</text>
+   </g>
+   <g id="text_89">
+    <text style="font-size: 8px; font-family: 'Times New Roman'; text-anchor: middle; fill: #52514e; opacity: 0.9" x="438.410323" y="441.395019" transform="rotate(-0 438.410323 441.395019)">drill rel 0.40</text>
+   </g>
+   <g id="text_90">
+    <text style="font-size: 10.5px; font-family: 'Times New Roman'; text-anchor: start; fill: #0b0b0b" x="486.493548" y="427.168412" transform="rotate(-0 486.493548 427.168412)">WR only: the lead to watch. Fails the p90 and 2025-class checks.</text>
+   </g>
+  </g>
+  <g id="text_91">
+   <text style="font-weight: 700; font-size: 15px; font-family: 'Times New Roman'; text-anchor: start; fill: #0b0b0b" x="11.232" y="17.511188" transform="rotate(-0 11.232 17.511188)">Which Combine drill numbers to trust on draft day</text>
+  </g>
+  <g id="text_92">
+   <text style="font-size: 10.5px; font-family: 'Times New Roman'; fill: #52514e" transform="translate(11.232 47.245925)">Verdict per drill quality and position group, from the transfer test and its robustness checks. Number = partial r with the same</text>
+   <text style="font-size: 10.5px; font-family: 'Times New Roman'; fill: #52514e" transform="translate(11.232 58.37695)">quality in games. "Drill rel" = how well the Combine drill repeats itself (test-retest r).</text>
+   <text style="font-size: 10.5px; font-family: 'Times New Roman'; fill: #52514e" transform="translate(11.232 69.507976)">Braking, and most OL and DB drill numbers, barely repeat at the Combine, so they have little signal to carry into games.</text>
+  </g>
+  <g id="text_93">
+   <text style="font-size: 10px; font-family: 'Times New Roman'; fill: #52514e" transform="translate(11.232 470.216109)">Data: NFL Big Data Bowl 2027, 2023-25 draft classes, regular season. Trust = multiple-test significant and stable across draft classes,</text>
+   <text style="font-size: 10px; font-family: 'Times New Roman'; fill: #52514e" transform="translate(11.232 480.817085)">the 200-play floor and without pick. Care = significant but fragile (p90 CI includes 0).</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pc87a7fc895">
+   <rect x="9.36" y="107.712" width="917.28" height="347.616"/>
+  </clipPath>
+ </defs>
+</svg>

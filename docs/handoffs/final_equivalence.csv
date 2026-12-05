@@ -1,0 +1,25 @@
+group,quality,n,r_partial,lo90,hi90,q_bh,label
+DL,top_speed,59,0.4688,0.2858,0.6263,0.0032,transfers
+DL,a0,59,-0.0470,-0.2620,0.1894,0.9325,rules out a top-speed-sized link
+DL,accel,76,0.1732,0.0266,0.3555,0.5200,inconclusive
+DL,accel_fly,76,0.1476,0.0111,0.3092,0.5940,inconclusive
+DL,decel,76,-0.0682,-0.2539,0.1178,0.9200,rules out a top-speed-sized link
+DL,cut,76,0.1812,-0.0017,0.3465,0.5200,inconclusive
+OL,top_speed,56,0.3690,0.1504,0.5423,0.0402,transfers
+OL,a0,56,0.1544,-0.0481,0.3699,0.6206,inconclusive
+OL,accel,69,0.1564,-0.0857,0.3308,0.5940,inconclusive
+OL,accel_fly,69,0.0504,-0.1654,0.2247,0.9266,rules out a top-speed-sized link
+OL,decel,69,0.0358,-0.1719,0.2102,0.9370,rules out a top-speed-sized link
+OL,cut,69,-0.0772,-0.2746,0.1205,0.9200,rules out a top-speed-sized link
+WR,top_speed,57,0.5191,0.3129,0.6838,0.0023,transfers
+WR,a0,57,0.0115,-0.2522,0.2887,0.9973,rules out a top-speed-sized link
+WR,accel,63,-0.0005,-0.2407,0.2255,0.9973,rules out a top-speed-sized link
+WR,accel_fly,63,0.0616,-0.1651,0.2745,0.9266,rules out a top-speed-sized link
+WR,decel,63,-0.0070,-0.2485,0.2036,0.9973,rules out a top-speed-sized link
+WR,cut,63,0.4269,0.2090,0.6051,0.0056,transfers
+DB,top_speed,60,0.4701,0.2640,0.6298,0.0032,transfers
+DB,a0,60,0.0050,-0.2604,0.2338,0.9973,rules out a top-speed-sized link
+DB,accel,71,-0.0550,-0.2336,0.1302,0.9266,rules out a top-speed-sized link
+DB,accel_fly,71,-0.1400,-0.3841,0.0062,0.6206,inconclusive
+DB,decel,71,-0.1185,-0.3296,0.0966,0.6946,inconclusive
+DB,cut,71,0.0777,-0.1169,0.2569,0.9200,rules out a top-speed-sized link

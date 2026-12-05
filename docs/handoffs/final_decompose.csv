@@ -1,0 +1,46 @@
+stat,group,n,est,lo,hi
+G1 share seen by 40 + size,MEAN4,113,0.5849,0.4110,0.8277
+G1 share seen by 40 + size,DL,29,0.7489,0.6088,0.9204
+G1 share seen by 40 + size,OL,26,0.4634,-0.0974,1.0150
+G1 share seen by 40 + size,WR,27,0.6953,0.4048,1.2128
+G1 share seen by 40 + size,DB,31,0.4321,0.1119,0.8963
+G1 share added by sensor,MEAN4,113,0.0673,0.0019,0.2164
+G1 share added by sensor,DL,29,0.0697,-0.0051,0.1881
+G1 share added by sensor,OL,26,0.0298,-0.0813,0.4092
+G1 share added by sensor,WR,27,0.0366,-0.0424,0.3242
+G1 share added by sensor,DB,31,0.1331,-0.0311,0.4969
+G1 share game-only,MEAN4,113,0.3478,0.0712,0.4891
+G1 share game-only,DL,29,0.1814,0.0236,0.3078
+G1 share game-only,OL,26,0.5068,-0.0800,0.9685
+G1 share game-only,WR,27,0.2681,-0.2999,0.5364
+G1 share game-only,DB,31,0.4348,0.0191,0.7220
+G4 earlier pick vs season-1 equal-snap speed | 40+size,MEAN4,114,0.0534,-0.1285,0.2481
+G4 earlier pick vs season-1 equal-snap speed | 40+size,DL,29,-0.2372,-0.5405,0.1007
+G4 earlier pick vs season-1 equal-snap speed | 40+size,OL,26,0.1385,-0.2739,0.5122
+G4 earlier pick vs season-1 equal-snap speed | 40+size,WR,27,0.1512,-0.2388,0.5387
+G4 earlier pick vs season-1 equal-snap speed | 40+size,DB,32,0.1611,-0.2507,0.5721
+G2 F1 season-1 gap with 10-yard split held fixed,MEAN4,114,0.3545,0.1169,0.5224
+G2 F1 season-1 gap with 10-yard split held fixed,DL,29,0.3988,-0.0185,0.7171
+G2 F1 season-1 gap with 10-yard split held fixed,OL,26,0.3393,-0.1314,0.6491
+G2 F1 season-1 gap with 10-yard split held fixed,WR,27,0.2745,-0.1377,0.6316
+G2 F1 season-1 gap with 10-yard split held fixed,DB,32,0.4056,-0.1182,0.7030
+G2 game mph per sensor mph beyond the 40,MEAN4,232,0.5686,0.1852,0.8993
+G2 game mph per sensor mph beyond the 40,DL,,0.4159,-0.5972,1.4135
+G2 game mph per sensor mph beyond the 40,OL,,0.7994,0.0537,1.4800
+G2 game mph per sensor mph beyond the 40,WR,,0.5199,-0.1413,1.0033
+G2 game mph per sensor mph beyond the 40,DB,,0.5391,-0.0033,1.0583
+G2 game mph per 1 SD of sensor beyond the 40,MEAN4,232,0.1463,0.0507,0.2114
+G2 game mph per 1 SD of sensor beyond the 40,DL,,0.0866,-0.1080,0.2779
+G2 game mph per 1 SD of sensor beyond the 40,OL,,0.2211,0.0112,0.3563
+G2 game mph per 1 SD of sensor beyond the 40,WR,,0.1356,-0.0319,0.2445
+G2 game mph per 1 SD of sensor beyond the 40,DB,,0.1420,-0.0008,0.2672
+G3 fast (>+0.5) stays positive,ALL,26,0.7308,0.5392,0.8630
+G3 slow (<-0.5) stays negative,ALL,27,0.8148,0.6330,0.9182
+"G3 base rate: same sign, all players",ALL,114,0.6140,0.5223,0.6983
+G1w share seen by 40 + size (covariance-weighted),WEIGHTED,113,0.6497,0.5446,0.8155
+G1w share added by sensor (covariance-weighted),WEIGHTED,113,0.0659,0.0065,0.1577
+G1w share game-only (covariance-weighted),WEIGHTED,113,0.2845,0.1226,0.3821
+G1 share of draws with a group share outside 0-1,DL,2000,0.0665,,
+G1 share of draws with a group share outside 0-1,OL,2000,0.3480,,
+G1 share of draws with a group share outside 0-1,WR,2000,0.3620,,
+G1 share of draws with a group share outside 0-1,DB,2000,0.1315,,

@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Playing Faster Than the 40 Predicts Repeats</title>
+<style>
+:root { color-scheme: light; }
+html, body, h1, h2, h3, p, a, li, table, th, td, strong, em, code {
+  font-family: "Times New Roman", Times, serif;
+}
+body { max-width: 1080px; margin: 48px auto; padding: 0 28px;
+  color: #202020; background: white; font-size: 19px; line-height: 1.5; }
+h1 { font-size: 36px; line-height: 1.12; margin: 0 0 32px; }
+h2 { font-size: 27px; line-height: 1.2; margin-top: 38px; }
+h3 { font-size: 23px; line-height: 1.25; margin-top: 32px; }
+p { margin: 14px 0; } a { color: #214976; }
+img { width: 100%; height: auto; display: block; margin: 24px 0 8px; }
+p:has(> em:only-child) { font-size: 17px; line-height: 1.35; margin-bottom: 28px; }
+table { width: 100%; border-collapse: collapse; font-size: 17px; margin: 24px 0; }
+th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid #d8d8d8; }
+th { border-top: 1px solid #333; border-bottom: 1px solid #333; }
+li { margin: 10px 0; }
+@media print { body { margin: 0; max-width: none; font-size: 12pt; padding: 0; }
+  h1 { font-size: 24pt; } h2 { font-size: 18pt; } h3 { font-size: 15pt; }
+  table, p:has(> em:only-child) { font-size: 10pt; }
+  img, table { break-inside: avoid; } h2, h3 { break-after: avoid; }
+}
+</style></head><body>
+<h1>Playing Faster Than the 40 Predicts Repeats</h1>
+<h2>The question</h2>
+<p>Kamren Kinchens ran a 4.65 forty in 2024, slow for a safety. Cole Bishop ran 4.45. The Combine's tracking sensor clocked their top speeds 0.07 mph apart. In games, Kinchens played 0.8 to 1.0 mph faster than his 40 predicted in each of his first two seasons; Bishop played 0.7 to 1.1 mph slower. Scouts call this &quot;plays faster than he times&quot;. This paper turns it into a number that repeats and shows when a team can trust it.</p>
+<p>Playing time gets in the way. A player's fastest game play rises with every snap he gets, so raw speed leaderboards reward starters. I replace the raw maximum with <strong>equal-snap speed</strong>, the expected fastest play in 100 random plays. Three planned comparisons against the raw maximum decide whether it helps:</p>
+<ol>
+<li><strong>It tracks the Combine better.</strong> Partial r with Combine top speed rises by +0.13 (95% CI 0.02 to 0.22; 232 players).</li>
+<li><strong>It forecasts next season better.</strong> Correlation with season-2 speed rises by +0.16 (95% CI 0.07 to 0.24; 136 players).</li>
+<li><strong>It reveals more persistent gaps.</strong> The gap from a player's 40 repeats from season 1 to season 2 at partial r +0.42 (95% CI 0.23 to 0.59; 114 players), against +0.20 (95% CI −0.01 to +0.43) on raw maxima.</li>
+</ol>
+<p>Two later checks turn the comparison into a review tool. The gap repeats from weeks 1–9 to weeks 10–18 at +0.52 (95% CI 0.40 to 0.64; 151 players). The 95th-percentile play forecasts better than equal-snap speed. Use equal snaps to compare top speeds and the 95th percentile to forecast; both reveal game speed beyond the 40's expectation.</p>
+<p><img src="../figures/fig1_hero_field.png?v=1791866516159364900" alt="Figure 1" /></p>
+<p><em>Figure 1. The safety with the slower 40 played faster in both seasons. Top: one rookie play each that peaks near the player's equal-snap speed. Bottom: equal-snap speed against the prediction from the 40, height and weight. I chose this pair by hand; Bishop has the lowest sensor reading beyond his 40 of the 31 defensive backs. The tests use every player.</em></p>
+<p><img src="../figures/fig1_hero_play.gif?v=1791866554565195300" alt="Figure 1, animated" /></p>
+<p><em>The same two plays replayed at real speed from the snap.</em></p>
+<h2>Data and method</h2>
+<p>The data cover 510 prospects from the 2023 to 2025 classes, with Combine results and 10 Hz Combine and regular-season tracking. I keep non-nullified scrimmage plays and players with at least 100 such plays, in four groups: defensive line, offensive line, receivers, defensive backs. Speed comes from smoothed coordinates (5-frame mean, 0.2 s difference), from the snap on, capped at 12 yd/s to drop glitches.</p>
+<p>For a player with N plays whose per-play top speeds are sorted low to high (v₁ ≤ … ≤ v_N), equal-snap speed is</p>
+<p><strong>E[best of n] = Σₖ vₖ · C(k−1, n−1) / C(N, n),   n = 100.</strong></p>
+<p>It is exact and stays on the scale scouts quote (a top speed in mph). n = 100 is the floor every player meets.</p>
+<p>Tests use partial correlations within position group, 2,000 player bootstraps, and the mean of the four groups. Each test was written into the analysis plan before it ran (addenda B to H); addenda F to H followed outside reviewers' exploratory looks, which the plan records.</p>
+<h2>Findings</h2>
+<h3>A raw maximum rewards playing time</h3>
+<p><img src="../figures/fig_v3_problem.png?v=1791866079433775900" alt="Figure 2" /></p>
+<p><em>Figure 2. A raw game maximum rewards playing time. Left: the median player's expected best play rises 0.8 to 1.6 mph from 100 to 400 plays. Right: 60 defensive backs ranked both ways.</em></p>
+<p>The all-plays maximum correlates with log playing time at +0.30 to +0.55 across groups; equal-snap speed correlates at −0.16 to +0.19. Switching measures moves 63% of players five or more places: Jaylon Jones (2,064 plays) falls from 7th to 37th of 60 defensive backs, and Kitan Crawford (136 plays) rises from 41st to 8th.</p>
+<h3>Fixed exposure beats the raw maximum</h3>
+<p><img src="../figures/fig_v3_proof.png?v=1791866080718577100" alt="Figure 3" /></p>
+<p><em>Figure 3. Equal snaps beat the raw maximum in all three planned comparisons. Gain in correlation, by group and on average, with 95% intervals.</em></p>
+<p>Against Combine top speed the gain is +0.13, or +0.06 (95% CI −0.04 to +0.14) without draft pick in the controls. Season-1 equal-snap speed forecasts season 2 at r 0.59 on average; the raw maximum manages 0.43.</p>
+<p>The strongest simple alternative is the 95th-percentile play. I scored leave-one-player-out forecasts of the season-2 90th-percentile play from the 40 and size plus one season-1 measure (114 players). The target was fixed before this test; as a percentile, it favors a percentile predictor. Mean error is 0.465 mph with the 95th percentile, 0.526 with equal-snap speed and 0.562 with the raw maximum; the 95th percentile's edge over equal snaps is 0.06 mph (95% CI 0.01 to 0.12). Equal-snap speed adds no detectable accuracy over the 40 and size alone (0.01 mph, −0.05 to +0.07). For forecasts, use the 95th percentile; for a top-speed comparison at equal exposure, use equal-snap speed.</p>
+<h3>Playing faster than the 40 repeats</h3>
+<p><img src="../figures/fig_v3_repeat.png?v=1791866081994247400" alt="Figure 4" /></p>
+<p><em>Figure 4. Playing faster than the 40 predicts repeats across seasons and within one. Left: each player's gap from his 40-based prediction in his first two seasons. Right: how strongly the gap repeats on three measures, and how often a ±0.5 mph flag keeps its sign.</em></p>
+<p>I predict each player's equal-snap speed from his official 40, height and weight, within group and period, and keep the gap. The cross-season sample is 114 players from the 2023 and 2024 classes with 100+ plays in two straight seasons.</p>
+<p>The gap repeats at partial r +0.42 (95% CI 0.23 to 0.59), from +0.29 for receivers (interval includes zero) to +0.53 for the defensive line. On the 95th-percentile play it repeats at +0.60 (0.44 to 0.74). Adding pick, sensor top speed, season pair or play counts, one at a time, leaves +0.38 to +0.45.</p>
+<p>Most players kept their job: 109 of the 114 had the same main team in both seasons. Holding two role shares from both seasons fixed (alignment, plus pass-play share, route depth or deep-zone coverage) leaves +0.40 (95% CI 0.12 to 0.59). The result is repeatable speed given observed role, not a trait cleared of scheme.</p>
+<h3>After week 9, game speed improves the forecast</h3>
+<p>I split each season after week 9 and kept each player's first season with 100+ plays in both halves: 151 players, 77% in their rookie season, 69 with fewer than 500 plays that year. Using all weeks 1–9 plays, the gap beyond the 40 and size repeats into weeks 10–18 at +0.52 (95% CI 0.40 to 0.64), also +0.52 (0.36 to 0.67) with role in both halves held fixed.</p>
+<p>Adding early-half 95th-percentile speed to the 40 and size cuts held-out late-half forecast error from 0.555 to 0.410 mph: a gain of 0.146 mph (95% CI 0.084 to 0.205; 151 players). Equal-snap speed adds 0.061 mph (0.010 to 0.107). These forecasts target late-half 90th-percentile speed. The tested checkpoint is week 9, not the first 100 plays.</p>
+<p>Of 87 players beyond ±0.5 mph after week 9, 77% (67% to 85%) kept the same sign, against 66% overall. Across seasons, 77% of 53 flags held (64% to 87%). A held flag need not retain a 0.5 mph gap.</p>
+<table>
+<thead>
+<tr>
+  <th>player</th>
+  <th>plays, season 1 and 2</th>
+  <th>40</th>
+  <th>season 1: expected vs equal-snap</th>
+  <th>gap</th>
+  <th>season 2 gap</th>
+  <th>flag</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Kelee Ringo, DB</td>
+  <td>186, 110</td>
+  <td>4.36</td>
+  <td>19.1 vs 21.0 mph</td>
+  <td>+1.9</td>
+  <td>+0.6</td>
+  <td>held</td>
+</tr>
+<tr>
+  <td>Austin Booker, DL</td>
+  <td>271, 502</td>
+  <td>4.79</td>
+  <td>16.6 vs 18.3 mph</td>
+  <td>+1.7</td>
+  <td>−0.1</td>
+  <td>faded</td>
+</tr>
+</tbody>
+</table>
+<p><em>Season-1 review card. Chosen by a fixed rule: the largest flagged season-1 gaps that held and that failed. Expected = leave-one-out prediction from the 40 and size. These are full-season examples.</em></p>
+<h3>What the Combine sees</h3>
+<p><img src="../figures/fig_v3_decompose.png?v=1791866088228247300" alt="Figure 5" /></p>
+<p><em>Figure 5. A quarter to a third of repeatable game speed is invisible at the Combine. Shares of season-to-season covariance in equal-snap speed.</em></p>
+<p>Before the draft, each 0.1 s faster in the official 40 goes with +0.26 game mph (95% CI 0.18 to 0.35; 232 players), holding size, class and pick fixed. Splitting what repeats from season 1 to season 2 exactly into parts, the 40, height and weight account for 58% (95% CI 41% to 83%), sensor top speed adds 7% (0% to 22%), and 35% (7% to 49%) shows only in games; weighting groups by how much they repeat gives 65%, 7% and 28%. These are covariance shares, not shares of talent, and the game-only part includes scheme and role.</p>
+<p>The sensor's part is real but small. Holding the 40 fixed, each extra mph of sensor top speed goes with +0.57 game mph (95% CI 0.19 to 0.90). It relates to the season-1 gap at partial r +0.37 (0.15 to 0.52) and to the season-2 gap at +0.20 (0.01 to 0.40). Held-out season-2 error stays at 0.62 mph (gain −0.03 to +0.03). The sensor earns a closer look, not a board adjustment.</p>
+<table>
+<thead>
+<tr>
+  <th>group</th>
+  <th>median 40</th>
+  <th>expected equal-snap speed</th>
+  <th>80% range</th>
+  <th>per 0.1 s faster</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>DL</td>
+  <td>4.81</td>
+  <td>16.3 mph</td>
+  <td>15.3 to 17.4</td>
+  <td>+0.23 mph</td>
+</tr>
+<tr>
+  <td>OL</td>
+  <td>5.13</td>
+  <td>13.7 mph</td>
+  <td>12.7 to 14.9</td>
+  <td>+0.15 mph</td>
+</tr>
+<tr>
+  <td>WR</td>
+  <td>4.46</td>
+  <td>19.9 mph</td>
+  <td>19.2 to 20.5</td>
+  <td>+0.32 mph</td>
+</tr>
+<tr>
+  <td>DB</td>
+  <td>4.48</td>
+  <td>19.4 mph</td>
+  <td>18.6 to 20.2</td>
+  <td>+0.32 mph</td>
+</tr>
+</tbody>
+</table>
+<p><em>The full-season 40 card: expected equal-snap speed at each group's median size, for players who earn 100+ plays; 80% range from leave-one-out errors. Midseason comparisons require a weeks 1–9 baseline.</em></p>
+<h3>Why top speed</h3>
+<p><img src="../figures/fig2_transfer_map.png?v=1791865847881057400" alt="Figure 6" /></p>
+<p><em>Figure 6. Top speed transfers across all four groups. Partial r with each quality's game counterpart, 90% intervals, Benjamini-Hochberg over 24 tests.</em></p>
+<p>Only top speed transfers in all four groups. For 12 of the other 20 cells, the 90% interval rules out |r| ≥ 0.30; seven are inconclusive. This supports sprint speed as a game-speed indicator; it does not rank drills' value for other football skills.</p>
+<h2>How a team can use it</h2>
+<ul>
+<li><strong>Before the draft:</strong> use the full-season 40 card as context. Where sensor speed beats what the 40 implies, schedule a closer speed review.</li>
+<li><strong>After week 9:</strong> with 100+ early plays, calculate speed from all weeks 1–9 plays. Subtract a position-specific weeks 1–9 expectation from the 40, height and weight; section 8i computes it. An equal-snap gap beyond ±0.5 mph flags tape review. Use the 95th percentile for forecasts.</li>
+<li><strong>At the review:</strong> inspect plays near the measured speed and check alignment, assignment and available running space. Decide whether the speed expectation needs updating; Booker's flag shows why tape matters.</li>
+<li><strong>On a roster:</strong> compare top speeds on equal snaps. Deployment and contract decisions need evidence of football value.</li>
+</ul>
+<h2>What this cannot claim</h2>
+<p>Three planned pathways to per-snap outcomes (get-off, pressure allowed, separation) all have intervals that include zero. Groups hold 26 to 43 players. The midseason sample requires 100 late-half plays, so it excludes players who later lose exposure. Calibration uses retrospective cohorts, not a prospective deployment. Opponents are not tracked; scheme and role stay mixed into every gap.</p>
+<h2>Appendix</h2>
+<p>Public notebook with code (Apache-2.0), analysis plan with addenda A to H and deviations: [link]. Data stays on Kaggle under the competition license.</p>
+<p>Three public 2027 notebooks shaped this one: Candice Williams's <a href="https://www.kaggle.com/code/candiceevawilliams/the-combine-can-t-see-the-cut">The Combine Can't See the Cut</a> (speed carries, the cut does not), Dariush Afshar's <a href="https://www.kaggle.com/code/dariushafshar/combine-tracking-audit-speed-r-0-95-start-r-0-28">Combine Tracking Audit</a> (data traps fixed here), and Amer Alkhalili's <a href="https://www.kaggle.com/code/ameralkhalili/bdb27-speed-realization">Speed Realization</a> (a similar gap against Combine top speed, with split-half reliability).</p>
+
+</body></html>

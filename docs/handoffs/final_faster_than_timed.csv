@@ -1,0 +1,30 @@
+stat,group,n,est,lo,hi
+E1 fixed 100 (primary),MEAN4,114,0.4202,0.2328,0.5898
+E1 fixed 100 (primary),DL,29,0.5277,0.2152,0.7489
+E1 fixed 100 (primary),OL,26,0.3954,0.0240,0.7401
+E1 fixed 100 (primary),WR,27,0.2924,-0.1603,0.7101
+E1 fixed 100 (primary),DB,32,0.4653,0.0776,0.7167
+contrast: raw max,MEAN4,114,0.1962,-0.0072,0.4303
+contrast: raw max,DL,29,0.4496,0.0874,0.7619
+contrast: raw max,OL,26,0.0855,-0.3998,0.5108
+contrast: raw max,WR,27,0.1117,-0.2919,0.6229
+contrast: raw max,DB,32,0.1381,-0.2702,0.5683
+sens: + role share,MEAN4,114,0.4156,0.2194,0.5967
+sens: + role share,DL,29,0.5287,0.1947,0.7452
+sens: + role share,OL,26,0.4489,0.0378,0.7876
+sens: + role share,WR,27,0.2777,-0.1730,0.7373
+sens: + role share,DB,32,0.4070,-0.0204,0.6998
+"dev: + role, DB = high-safety share",MEAN4,114,0.4272,0.2282,0.6046
+"dev: + role, DB = high-safety share",DL,29,0.5287,0.1947,0.7452
+"dev: + role, DB = high-safety share",OL,26,0.4489,0.0378,0.7876
+"dev: + role, DB = high-safety share",WR,27,0.2777,-0.1730,0.7373
+"dev: + role, DB = high-safety share",DB,32,0.4536,0.0054,0.7249
+diff fixed - raw,MEAN4,114,0.2240,0.0135,0.4053
+diff fixed - raw,DL,29,0.0781,-0.2893,0.4556
+diff fixed - raw,OL,26,0.3099,-0.1728,0.8326
+diff fixed - raw,WR,27,0.1807,-0.2315,0.4431
+diff fixed - raw,DB,32,0.3273,-0.1434,0.6979
+persist: faster (>+0.5) stays positive,ALL,22,0.6818,NaN,NaN
+persist: slower (<-0.5) stays negative,ALL,24,0.8333,NaN,NaN
+mean season-2 residual of the faster group (mph),ALL,22,0.4224,NaN,NaN
+mean season-2 residual of the slower group (mph),ALL,24,-0.4836,NaN,NaN

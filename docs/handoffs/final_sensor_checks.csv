@@ -1,0 +1,73 @@
+stat,group,n,est,lo,hi
+F1 sensor vs FIX1 | 40+size,MEAN4,114,0.3659,0.1510,0.5240
+F1 sensor vs FIX1 | 40+size,DL,29,0.4452,0.0483,0.7374
+F1 sensor vs FIX1 | 40+size,OL,26,0.3749,-0.0789,0.7026
+F1 sensor vs FIX1 | 40+size,WR,27,0.2506,-0.1404,0.5532
+F1 sensor vs FIX1 | 40+size,DB,32,0.3929,-0.1331,0.7044
+F1 sensor vs FIX2 | 40+size,MEAN4,114,0.2035,0.0101,0.4001
+F1 sensor vs FIX2 | 40+size,DL,29,0.3292,-0.0706,0.6149
+F1 sensor vs FIX2 | 40+size,OL,26,0.0586,-0.2639,0.4859
+F1 sensor vs FIX2 | 40+size,WR,27,0.1402,-0.3656,0.5930
+F1 sensor vs FIX2 | 40+size,DB,32,0.2860,-0.1340,0.6126
+F3 E1 + sensor,MEAN4,114,0.3848,0.1745,0.5726
+F3 E1 + sensor,DL,29,0.4507,0.0738,0.7277
+F3 E1 + sensor,OL,26,0.4035,-0.0292,0.7575
+F3 E1 + sensor,WR,27,0.2684,-0.2370,0.7144
+F3 E1 + sensor,DB,32,0.4165,0.0264,0.6980
+F3 E1 + pick,MEAN4,114,0.4450,0.2533,0.6136
+F3 E1 + pick,DL,29,0.4682,0.1418,0.7240
+F3 E1 + pick,OL,26,0.4609,0.0206,0.8313
+F3 E1 + pick,WR,27,0.3562,-0.0479,0.7503
+F3 E1 + pick,DB,32,0.4947,0.1094,0.7449
+F3 E1 + season pair,MEAN4,114,0.4031,0.2192,0.5759
+F3 E1 + season pair,DL,29,0.5372,0.2253,0.7650
+F3 E1 + season pair,OL,26,0.3946,0.0103,0.7368
+F3 E1 + season pair,WR,27,0.2210,-0.1920,0.6722
+F3 E1 + season pair,DB,32,0.4598,0.0391,0.7180
+F3 E1 + log plays,MEAN4,114,0.3941,0.1755,0.5866
+F3 E1 + log plays,DL,29,0.4502,0.1343,0.7089
+F3 E1 + log plays,OL,26,0.3409,-0.2084,0.7406
+F3 E1 + log plays,WR,27,0.3611,-0.1375,0.7748
+F3 E1 + log plays,DB,32,0.4241,-0.0987,0.7668
+F4 D1 FIX1 vs p95_1 (target FIX2),MEAN4,114,-0.0207,-0.1094,0.0682
+F4 D1 FIX1 vs p95_1 (target FIX2),DL,29,0.0251,-0.0562,0.1391
+F4 D1 FIX1 vs p95_1 (target FIX2),OL,26,0.0702,-0.1835,0.3208
+F4 D1 FIX1 vs p95_1 (target FIX2),WR,27,-0.1462,-0.3518,0.0113
+F4 D1 FIX1 vs p95_1 (target FIX2),DB,32,-0.0318,-0.1638,0.1106
+F4 r p95_1 vs FIX2,MEAN4,114,0.6287,0.5066,0.7402
+F4 r p95_1 vs FIX2,DL,29,0.7725,0.6254,0.8787
+F4 r p95_1 vs FIX2,OL,26,0.4031,0.0574,0.7172
+F4 r p95_1 vs FIX2,WR,27,0.7168,0.5001,0.8866
+F4 r p95_1 vs FIX2,DB,32,0.6222,0.3703,0.8069
+F4 r FIX1 vs FIX2,MEAN4,114,0.6080,0.4899,0.7105
+F4 r FIX1 vs FIX2,DL,29,0.7977,0.6927,0.8728
+F4 r FIX1 vs FIX2,OL,26,0.4733,0.1935,0.7113
+F4 r FIX1 vs FIX2,WR,27,0.5706,0.2524,0.8113
+F4 r FIX1 vs FIX2,DB,32,0.5904,0.3591,0.7574
+F4 E1 with p95,MEAN4,114,0.6031,0.4441,0.7448
+F4 E1 with p95,DL,29,0.7532,0.4885,0.9056
+F4 E1 with p95,OL,26,0.3629,-0.1095,0.8132
+F4 E1 with p95,WR,27,0.7091,0.5084,0.8641
+F4 E1 with p95,DB,32,0.5873,0.2799,0.7878
+F3 E1 DB + deep-zone share (both seasons),DB,32,0.4597,0.0166,0.7362
+F3 E1 DB without (reference),DB,32,0.4653,NaN,NaN
+"F2 LOO MAE diff (B0 - B1, mph)",DL,29,0.0104,NaN,NaN
+"F2 LOO MAE diff (B0 - B1, mph)",OL,26,-0.0197,NaN,NaN
+"F2 LOO MAE diff (B0 - B1, mph)",WR,27,-0.0095,NaN,NaN
+"F2 LOO MAE diff (B0 - B1, mph)",DB,32,0.0123,NaN,NaN
+"F2 LOO MAE diff (B0 - B1, mph)",POOLED,113,-0.0008,-0.0316,0.0302
+F2 LOO MAE B0 (mph),POOLED,113,0.6221,NaN,NaN
+F2 LOO MAE B1 (mph),POOLED,113,0.6228,NaN,NaN
+F3 LOO fast (>+0.5) stays positive,ALL,26,0.7308,NaN,NaN
+F3 LOO slow (<-0.5) stays negative,ALL,27,0.8148,NaN,NaN
+F3 LOO fast season-2 mean (mph),ALL,26,0.5604,NaN,NaN
+F3 LOO slow season-2 mean (mph),ALL,27,-0.5291,NaN,NaN
+"F3 LOO fast stays positive, by group",DL,8,0.8750,NaN,NaN
+"F3 LOO fast stays positive, by group",OL,8,0.6250,NaN,NaN
+"F3 LOO fast stays positive, by group",WR,4,0.5000,NaN,NaN
+"F3 LOO fast stays positive, by group",DB,6,0.8333,NaN,NaN
+F5 sensor vs game | 40 + primary controls,MEAN4,232,0.2389,0.0897,0.3631
+F5 sensor vs game | 40 + primary controls,DL,,0.1288,-0.1742,0.4315
+F5 sensor vs game | 40 + primary controls,OL,,0.3002,0.0195,0.4980
+F5 sensor vs game | 40 + primary controls,WR,,0.2871,-0.0835,0.5551
+F5 sensor vs game | 40 + primary controls,DB,,0.2397,-0.0060,0.4509
